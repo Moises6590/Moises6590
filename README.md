@@ -5,7 +5,7 @@ Técnico de suporte de TI e desenvolvedor em formação em Porto Alegre, RS, cur
 ## O que eu faço
 
 - Atendimento presencial (field service) em ambientes corporativos: diagnóstico de incidentes em computadores, terminais, periféricos e conectividade
-- Testes de rede com CMD, ping e ipconfig; instalação e configuração de equipamentos
+- Testes de rede; instalação e configuração de equipamentos
 - Registro e acompanhamento de ordens de serviço até a conclusão
 - Desenvolvimento de aplicações web com JavaScript/TypeScript e apoio de IA, com foco em lógica, regra de negócio, testes e QA
 
